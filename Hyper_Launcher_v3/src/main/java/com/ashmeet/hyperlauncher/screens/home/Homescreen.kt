@@ -2,6 +2,8 @@ package com.ashmeet.hyperlauncher.screens.home
 
 import android.annotation.SuppressLint
 import android.content.SharedPreferences
+import android.content.Intent
+import androidx.core.net.toUri
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
@@ -342,6 +344,33 @@ private fun ActionCardsContent(
                 icon = Icons.Rounded.Share,
                 position = CardPosition.MIDDLE,
                 onClick = onSocialMediaClick
+            )
+            val cardContext = LocalContext.current
+
+            ActionCard(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(60.dp),
+                title = "MS Play SMP Discord",
+                icon = Icons.AutoMirrored.Rounded.Send,
+                position = CardPosition.MIDDLE,
+                onClick = {
+                    val intent = Intent(Intent.ACTION_VIEW, "https://discord.gg/ED2Jxzrmef".toUri())
+                    cardContext.startActivity(intent)
+                }
+            )
+
+            ActionCard(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(60.dp),
+                title = "ProMan Discord",
+                icon = Icons.AutoMirrored.Rounded.Send,
+                position = CardPosition.MIDDLE,
+                onClick = {
+                    val intent = Intent(Intent.ACTION_VIEW, "https://discord.gg/fcNPVVKGNx".toUri())
+                    cardContext.startActivity(intent)
+                }
             )
 
             ActionCard(
