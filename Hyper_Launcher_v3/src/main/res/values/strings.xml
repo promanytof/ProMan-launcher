@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <!-- App name part -->
-    <string name="app_short_name">Hyper Launcher</string>
+    <string name="app_short_name">ProMan Launcher</string>
 
     <!-- Action bar part -->
     <string name="close">close</string>
@@ -20,7 +20,7 @@
     <string name="preference_language_portuguese">Português</string>
     <string name="preference_language_turkish">Türkçe</string>
     <string name="preference_language_vietnamese">Tiếng Việt</string>
-    <string name="preference_language_hindi">हिन्दी</string>
+    <string name="preference_language_hindi">বাংলা</string>
     <string name="preference_language_arabic">العربية</string>
     <string name="preference_language_ukrainian">Українська</string>
 
