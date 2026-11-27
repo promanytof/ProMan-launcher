@@ -9,7 +9,7 @@ static std::shared_ptr<discordpp::Client> gClient;
 extern "C" JNIEXPORT void JNICALL
 Java_com_ashmeet_hyperlauncher_utils_Discord_init(JNIEnv*, jobject, jlong appId) {
     gClient = std::make_shared<discordpp::Client>();
-    gClient->SetApplicationId((uint64_t)appId);   // no Connect() needed
+    gClient->SetApplicationId((uint64_t)appId);
 }
 
 extern "C" JNIEXPORT void JNICALL
@@ -24,12 +24,12 @@ Java_com_ashmeet_hyperlauncher_utils_Discord_setPresence(JNIEnv* env, jobject, j
     activity.SetState(s);
 
     discordpp::ActivityTimestamps ts;
-    ts.SetStart(time(nullptr));          // elapsed timer
+    ts.SetStart(time(nullptr));          // Playing time (elapsed timer)
     activity.SetTimestamps(ts);
 
     discordpp::ActivityAssets assets;
-    assets.SetLargeImage("hyper_logo");  // your asset key, lowercase
-    assets.SetLargeText("Hyper Launcher");
+    assets.SetLargeImage("hyper_logo");
+    assets.SetLargeText("ProMan Launcher");
     activity.SetAssets(assets);
 
     gClient->UpdateRichPresence(activity, [](discordpp::ClientResult r) {
