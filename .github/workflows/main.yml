@@ -28,5 +28,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ProMan-Launcher-APK
-          path: Hyper_Launcher_v3/build/outputs/apk/debug/*.apk
-          
+          path: "**/build/outputs/apk/**/*.apk"
